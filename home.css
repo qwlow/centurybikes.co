@@ -810,7 +810,7 @@
   font-size: 2.25rem;
   font-weight: 400;
   font-family: Lato, sans-serif;
-  margin: 78px auto 0 40px;
+  margin: 30px auto 0 40px;
 }
 
 .u-section-6 .u-text-2 {
@@ -846,7 +846,7 @@
 .u-section-6 .u-text-4 {
   font-weight: 400;
   font-size: 0.875rem;
-  margin: 51px 187px 0 40px;
+  margin: 40px 187px 15px 40px;
 }
 
 .u-section-6 .u-layout-cell-2 {
@@ -868,10 +868,6 @@
 
   .u-section-6 .u-layout-cell-1 {
     min-height: 330px;
-  }
-
-  .u-section-6 .u-text-3 {
-    margin-top: 20px;
   }
 
   .u-section-6 .u-text-4 {
@@ -937,7 +933,7 @@
   .u-section-6 .u-container-layout-1 {
     padding-top: 0;
     padding-left: 0;
-    padding-right: 0;
+    padding-bottom: 65px;
   }
 
   .u-section-6 .u-text-1 {
