@@ -456,19 +456,18 @@
 }
 
 .u-section-3 .u-container-layout-3 {
-  padding: 30px 60px;
+  padding: 60px 60px;
 }
 
 .u-section-3 .u-text-1 {
   font-size: 2.5rem;
   font-weight: 400;
-  margin: 65px 0 0;
 }
 
 .u-section-3 .u-text-2 {
   font-size: 1.25rem;
   line-height: 1.4;
-  margin: 24px 0 0;
+  margin: 35px 0 0;
 }
 
 @media (max-width: 1199px) {
@@ -523,11 +522,6 @@
   .u-section-3 .u-layout-cell-3 {
     min-height: 100px;
   }
-
-  .u-section-3 .u-container-layout-3 {
-    padding-left: 30px;
-    padding-right: 30px;
-  }
 }
 
 @media (max-width: 767px) {
@@ -553,11 +547,6 @@
   }
 
   .u-section-3 .u-container-layout-2 {
-    padding-left: 10px;
-    padding-right: 10px;
-  }
-
-  .u-section-3 .u-container-layout-3 {
     padding-left: 10px;
     padding-right: 10px;
   }
@@ -596,14 +585,12 @@
   .u-section-3 .u-text-1 {
     font-size: 2rem;
     width: auto;
-    margin-top: 12px;
     margin-left: 28px;
     margin-right: 28px;
   }
 
   .u-section-3 .u-text-2 {
     width: auto;
-    margin-top: 28px;
     margin-left: 28px;
     margin-right: 28px;
   }
